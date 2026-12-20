@@ -51,3 +51,24 @@ The two maps compare world remittances (% of GDP) in 2023 using Web Mercator and
 Web Mercator exaggerates the size of areas at higher latitudes. For example, Africa represents 10.2% in Web Mercator but 22.2% in Equal Earth. Europe represents 31.1% in Web Mercator but 17.1% in Equal Earth. Therefore, Equal Earth provides a more realistic comparison of continental areas.
 
 ![Figure 2](figures/Figure2_Projection_Comparison.svg)
+
+### Question 3.1 – Remittances Change (2013–2023)
+- Countries with values in both years: 167
+- Countries with calculated change: 167
+
+### Question 3.2 – Increase and Decrease
+- Countries with increased remittances: 95
+- Countries with decreased remittances: 72
+- Countries with no change: 0
+- Largest increase: Nicaragua (NIC), +16.3389 percentage points
+- Largest decrease: Armenia (ARM), −13.3152 percentage points
+
+### Question 3.3 – Focus Country: Grenada (GRD)
+- 2013: 4.5730%
+- 2023: 3.0453%
+- Change: −1.5277 percentage points
+
+### Question 3.4 – World Map
+The map shows the change in personal remittances received (% of GDP) between 2013 and 2023 using the Equal Earth projection. Red represents a decrease, green represents an increase, and grey represents missing data. The colour scale is centred at zero with equal ranges on both sides.
+
+![Figure 3](figures/Figure3_Remittances_Change.svg)
