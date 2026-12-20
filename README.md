@@ -56,14 +56,14 @@ Web Mercator exaggerates the size of areas at higher latitudes. For example, Afr
 - Countries with values in both years: 167
 - Countries with calculated change: 167
 
-### Increase and Decrease
+#### Increase and Decrease
 - Countries with increased remittances: 95
 - Countries with decreased remittances: 72
 - Countries with no change: 0
 - Largest increase: Nicaragua (NIC), +16.3389 percentage points
 - Largest decrease: Armenia (ARM), −13.3152 percentage points
 
-### Focus Country: Grenada (GRD)
+#### Focus Country: Grenada (GRD)
 - 2013: 4.5730%
 - 2023: 3.0453%
 - Change: −1.5277 percentage points
