@@ -76,3 +76,8 @@ The map shows the change in personal remittances received (% of GDP) between 201
 ### Question 3.5 – Why the Midpoint Must Be Zero
 
 The midpoint must be zero because zero represents no change in remittances between 2013 and 2023. Negative values show a decrease, while positive values show an increase. Both sides of the colour scale must have equal lengths so that increases and decreases are represented fairly. If the two sides are unequal, the map may exaggerate one direction of change and make comparisons misleading.
+
+### Bonus Question: Dorling Cartogram (Population and Remittances, 2023)
+
+The Dorling cartogram represents each country's population through circle size and personal remittances received (% of GDP) through colour. Larger circles indicate more populated countries, while darker colours indicate higher remittance shares. Unlike the choropleth map in Question 1, this cartogram highlights population differences and gives more visual prominence to highly populated countries. It helps compare population size and remittance levels together.
+
