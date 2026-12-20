@@ -81,3 +81,4 @@ The midpoint must be zero because zero represents no change in remittances betwe
 
 The Dorling cartogram represents each country's population through circle size and personal remittances received (% of GDP) through colour. Larger circles indicate more populated countries, while darker colours indicate higher remittance shares. Unlike the choropleth map in Question 1, this cartogram highlights population differences and gives more visual prominence to highly populated countries. It helps compare population size and remittance levels together.
 
+ ![Figure 5](figures/Figure5_Dorling_Cartogram.svg)
