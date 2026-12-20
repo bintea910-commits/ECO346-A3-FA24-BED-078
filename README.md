@@ -72,3 +72,7 @@ Web Mercator exaggerates the size of areas at higher latitudes. For example, Afr
 The map shows the change in personal remittances received (% of GDP) between 2013 and 2023 using the Equal Earth projection. Red represents a decrease, green represents an increase, and grey represents missing data. The colour scale is centred at zero with equal ranges on both sides.
 
 ![Figure 3](figures/Figure3_Remittances_Change.svg)
+
+### Question 3.5 – Why the Midpoint Must Be Zero
+
+The midpoint must be zero because zero represents no change in remittances between 2013 and 2023. Negative values show a decrease, while positive values show an increase. Both sides of the colour scale must have equal lengths so that increases and decreases are represented fairly. If the two sides are unequal, the map may exaggerate one direction of change and make comparisons misleading.
