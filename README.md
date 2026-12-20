@@ -56,24 +56,24 @@ Web Mercator exaggerates the size of areas at higher latitudes. For example, Afr
 - Countries with values in both years: 167
 - Countries with calculated change: 167
 
-### Question 3.2 – Increase and Decrease
+### Increase and Decrease
 - Countries with increased remittances: 95
 - Countries with decreased remittances: 72
 - Countries with no change: 0
 - Largest increase: Nicaragua (NIC), +16.3389 percentage points
 - Largest decrease: Armenia (ARM), −13.3152 percentage points
 
-### Question 3.3 – Focus Country: Grenada (GRD)
+### Focus Country: Grenada (GRD)
 - 2013: 4.5730%
 - 2023: 3.0453%
 - Change: −1.5277 percentage points
 
-### Question 3.4 – World Map
-The map shows the change in personal remittances received (% of GDP) between 2013 and 2023 using the Equal Earth projection. Red represents a decrease, green represents an increase, and grey represents missing data. The colour scale is centred at zero with equal ranges on both sides.
+### Question 3.2 – World Map
+The map shows the change in personal remittances received (% of GDP) between 2013 and 2023 using the Equal Earth projection. Red represents a decrease, green represents an increase, and grey represents missing data. The colour scale is centred at zero with equal ranges on both sides. Of the 167 countries with data, 141 matched the map geometry: 84 show an increase and 57 show a decrease.
 
 ![Figure 3](figures/Figure3_Remittances_Change.svg)
 
-### Question 3.5 – Why the Midpoint Must Be Zero
+### Question 3.3 – Why the Midpoint Must Be Zero
 
 The midpoint must be zero because zero represents no change in remittances between 2013 and 2023. Negative values show a decrease, while positive values show an increase. Both sides of the colour scale must have equal lengths so that increases and decreases are represented fairly. If the two sides are unequal, the map may exaggerate one direction of change and make comparisons misleading.
 

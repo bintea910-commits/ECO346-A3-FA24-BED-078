@@ -173,6 +173,8 @@ plt.savefig(
 plt.close()
 
 print("\nQ3.4 map saved successfully.")
-
+print("Mapped countries:", map_data["Change"].notna().sum())
+print("Mapped increase:", (map_data["Change"] > 0).sum())
+print("Mapped decrease:", (map_data["Change"] < 0).sum())
 
 
